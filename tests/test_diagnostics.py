@@ -27,6 +27,24 @@ class DiagnosticsTests(unittest.TestCase):
     def test_battery_unknown(self):
         self.assertEqual(parse_battery("level: bad\nscale: 0"), {"percent": None, "temperature_c": None, "charging": None})
 
+    def test_battery_power_sources(self):
+        wired = "AC powered: false\nUSB powered: false\n"
+        for wireless, expected in (("true", True), ("false", False)):
+            with self.subTest(wireless=wireless):
+                battery = parse_battery(wired + "Wireless powered: " + wireless)
+                self.assertIs(battery["charging"], expected)
+                self.assertIsNone(battery["percent"])
+
+    def test_battery_incomplete_readings(self):
+        self.assertEqual(parse_battery("level: 57\ntemperature: 238"), {
+            "percent": None, "temperature_c": 23.8, "charging": None,
+        })
+        for invalid in ("", "unknown", "29C"):
+            with self.subTest(temperature=invalid):
+                battery = parse_battery("level: 1\nscale: 4\ntemperature: " + invalid)
+                self.assertIsNone(battery["temperature_c"])
+                self.assertEqual(battery["percent"], 25.0)
+
     def test_storage(self):
         self.assertEqual(parse_data_storage("/dev/block/data 2048 1024 1024 50% /data"), {"total_mib": 2.0, "used_mib": 1.0, "available_mib": 1.0})
         self.assertIsNone(parse_data_storage("malformed"))

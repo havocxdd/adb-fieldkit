@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 570" width="1100" height="570" role="img" aria-label="adb-fieldkit terminal transcript">
+<rect width="100%" height="100%" rx="20" fill="#111827"/>
+<rect x="12" y="12" width="1076" height="546" rx="13" fill="#0b1220"/>
+<circle cx="36" cy="36" r="6" fill="#fb7185"/><circle cx="56" cy="36" r="6" fill="#fbbf24"/><circle cx="76" cy="36" r="6" fill="#4ade80"/>
+<text x="102" y="41" fill="#94a3b8" font-family="sans-serif" font-size="15">adb-fieldkit — terminal transcript</text>
+<path d="M12 56H1088" stroke="#253247"/>
+<text x="32" y="82" fill="#86efac" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve">$ python examples/demo.py   # simulated device</text>
+<text x="32" y="104" fill="#e5e7eb" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve"></text>
+<text x="32" y="126" fill="#e5e7eb" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve">SIMULATED DEVICE — no hardware involved</text>
+<text x="32" y="148" fill="#e5e7eb" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve">Android diagnostics</text>
+<text x="32" y="170" fill="#e5e7eb" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve">-------------------</text>
+<text x="32" y="192" fill="#e5e7eb" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve">Manufacturer: Example</text>
+<text x="32" y="214" fill="#e5e7eb" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve">Model: Demo Phone</text>
+<text x="32" y="236" fill="#e5e7eb" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve">Android Release: 15</text>
+<text x="32" y="258" fill="#e5e7eb" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve">Sdk: 35</text>
+<text x="32" y="280" fill="#e5e7eb" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve">Security Patch: 2025-01-01</text>
+<text x="32" y="302" fill="#e5e7eb" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve"></text>
+<text x="32" y="324" fill="#e5e7eb" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve">Battery</text>
+<text x="32" y="346" fill="#e5e7eb" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve">  percent: 72.0</text>
+<text x="32" y="368" fill="#e5e7eb" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve">  temperature c: 29.1</text>
+<text x="32" y="390" fill="#e5e7eb" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve">  charging: True</text>
+<text x="32" y="412" fill="#e5e7eb" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve"></text>
+<text x="32" y="434" fill="#e5e7eb" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve">Storage</text>
+<text x="32" y="456" fill="#e5e7eb" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve">  total mib: 65536.0</text>
+<text x="32" y="478" fill="#e5e7eb" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve">  used mib: 30720.0</text>
+<text x="32" y="500" fill="#e5e7eb" font-family="ui-monospace, monospace" font-size="16" xml:space="preserve">  available mib: 34816.0</text>
+<text x="32" y="545" fill="#94a3b8" font-family="sans-serif" font-size="14">Simulated ADB responses — no physical device attached.</text></svg>

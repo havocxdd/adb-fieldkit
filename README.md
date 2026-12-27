@@ -1,5 +1,38 @@
 # ADB Fieldkit
 
+Generate portable, read-only Android ADB diagnostic reports for device testers: battery, storage, Android version and security patch.
+
+**Status:** alpha · MIT license · self-contained CLI
+
+[Quick demo](docs/demo.md) · [Report an issue](https://github.com/havocxdd/adb-fieldkit/issues) · [Contribute](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
+
+![Terminal demonstration; text version available in docs/demo.md](docs/demo.svg)
+
+## Install directly from GitHub
+
+With Git and Python installed, try the latest source without cloning manually:
+
+```bash
+python -m pip install "git+https://github.com/havocxdd/adb-fieldkit.git"
+adb-fieldkit --help
+```
+
+Prefer isolated CLI tools? If you already use pipx, run `pipx install "git+https://github.com/havocxdd/adb-fieldkit.git"`.
+
+The project is not being advertised as a published PyPI package. For the included example files, clone the repository instead:
+
+```bash
+git clone https://github.com/havocxdd/adb-fieldkit.git
+cd adb-fieldkit
+python -m pip install .
+```
+
+## Who this is for
+
+- Compare battery and storage metrics while testing an Android device.
+- Generate a JSON report for a reproducible issue without deliberately sharing device serial numbers.
+
+
 A small, dependency-free command-line tool that produces a shareable Android device health report from Android Debug Bridge (ADB). Designed for device testers, open-source mobile developers and anyone diagnosing a USB-connected Android device.
 
 **Status:** initial alpha release candidate. Please review before relying on the output; device compatibility testing is a work in progress.
@@ -99,3 +132,10 @@ No claims of download counts, community adoption or external contributions are m
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Related tools
+
+- [webhook-fixture-kit](https://github.com/havocxdd/webhook-fixture-kit)
+- [local-markdown-search](https://github.com/havocxdd/local-markdown-search)
+
+[Find a beginner-friendly contribution](https://github.com/havocxdd/adb-fieldkit/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) or share a real reproducible use case.

@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,7 +8,8 @@ version = "0.1.0"
 description = "Read-only, privacy-conscious Android device diagnostics via ADB."
 readme = "README.md"
 requires-python = ">=3.9"
-license = {file = "LICENSE"}
+license = "MIT"
+license-files = ["LICENSE"]
 keywords = ["android", "adb", "diagnostics", "testing", "cli"]
 classifiers = [
   "Development Status :: 3 - Alpha",
@@ -17,6 +18,12 @@ classifiers = [
   "Topic :: Software Development :: Testing",
 ]
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/havocxdd/adb-fieldkit"
+Repository = "https://github.com/havocxdd/adb-fieldkit"
+Issues = "https://github.com/havocxdd/adb-fieldkit/issues"
+Changelog = "https://github.com/havocxdd/adb-fieldkit/blob/main/CHANGELOG.md"
 
 [project.scripts]
 adb-fieldkit = "adb_fieldkit.cli:main"

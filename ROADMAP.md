@@ -1,5 +1,13 @@
 # Roadmap
 
+Proposed work for the alpha; not promises or shipped capabilities. We welcome scoped contributions with tests.
+
+- [ ] Collect sanitized ADB output fixtures from varied Android versions and vendors.
+- [ ] Expand parser tests for low-storage, missing values and OEM differences.
+- [ ] Explore comparing two saved JSON reports without connecting a device.
+
+A simple first step: use the tool locally, share sanitized feedback in [Issues](https://github.com/havocxdd/adb-fieldkit/issues), or pick a small test case.
+
 These are proposed improvements, not shipped features or promises.
 
 - Validate parsers against volunteered, sanitized outputs from multiple Android manufacturers and versions.

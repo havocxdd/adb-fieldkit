@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adb-fieldkit"
+version = "0.1.0"
+description = "Read-only, privacy-conscious Android device diagnostics via ADB."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+keywords = ["android", "adb", "diagnostics", "testing", "cli"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.scripts]
+adb-fieldkit = "adb_fieldkit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
